@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="description" content="WrapGarage — студия детейлинга автомобилей." />
+    <link rel="preload" href="./gt4.glb" as="fetch" crossorigin />
+    <link rel="icon" href="./wg.png" />
+    <link rel="author" href="./credits.txt" />
+    <title>WrapGarage — Детейлинг</title>
+    <script type="module" crossorigin src="./assets/index-Cxl4AtW8.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DchHUiuM.css">
+  </head>
+  <body style="margin:0">
+    <style>
+      :root { --ink:#000; --sand:#e3d3bf; background:var(--ink) }
+      html:has(#loading:not(.ready)) { overflow:hidden }
+      #loading { position:fixed; inset:0; z-index:100; display:grid; place-content:center; gap:20px; background:var(--ink); transition:opacity .28s }
+      #loading img { width:104px; margin:auto; filter:brightness(0) invert(1) }
+      #loading i { display:block; height:2px; width:160px; background:#302b26 }
+      #loading i::after { content:''; display:block; height:100%; background:var(--sand); transform:scaleX(var(--progress,.04)); transform-origin:left; transition:transform .15s }
+      #loading.ready { opacity:0; pointer-events:none }
+      @media(prefers-reduced-motion:reduce){ #loading,#loading i::after { transition:none } }
+    </style>
+    <div id="loading" role="status" aria-label="Загрузка WrapGarage">
+      <img src="./wg.png" alt="" width="104" height="104" /><i></i>
+    </div>
+    <div id="root" inert></div>
+  </body>
+</html>

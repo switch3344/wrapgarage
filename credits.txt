@@ -1,0 +1,5 @@
+Porche GT4 by TegnoGenial — https://sketchfab.com/TegnoGenial
+https://sketchfab.com/3d-models/porche-gt4-c78853547a8744a7896e7b755095d66f
+CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+Adapted for WrapGarage. Mesh optimization, changes to materials, coordinate system and wheel rig. Wheels aligned, plates and mounts removed.
+
